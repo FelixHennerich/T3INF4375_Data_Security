@@ -158,7 +158,7 @@
   )
 
   set page(
-    margin: (top: 4cm, bottom: 3cm, left: 4cm, right: 3cm),
+    margin: (top: 4cm, bottom: 3cm, left: 2.5cm, right: 2cm),
     header:
       grid(
         columns: (1fr, 1fr),

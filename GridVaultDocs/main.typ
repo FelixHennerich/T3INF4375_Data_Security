@@ -2,7 +2,7 @@
 #import "glossary.typ": glossary-entries
 
 #show: clean-dhbw.with(
-  title: "Data Secruity - GridVault",
+  title: "Data Security - GridVault",
   authors: (
     (name: "Felix Hennerich", student-id: "2594549", 
      course: "TINF24F", course-of-studies: "Informatik Cybersecurity", 

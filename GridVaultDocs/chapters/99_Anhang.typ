@@ -7,7 +7,11 @@ Für die Bearbeitung der Aufgabe wurden folgende KI-Werkzeuge eingesetzt:
 *1. Mistral Vibe (GLM 5.3): Code-Generierung* \
 Dieses Modell wurde zur Generierung und Strukturierung des Codes verwendet. Dabei wurden Vorschläge des Modells für die Implementierung einzelner Programmteile sowie ganzer Klassen übernommen, geprüft und an die Aufgabenstellung angepasst.
 
-*2. Mistral Large 4: Grammatikalische Korrektur und Fehlererkennung*\
+*2. DeepSeek V4.1 Flash (Mistral Hosted): Test-Generierung* \
+Die Testdateien im `/test` Ordner wurden von Hand als Pseudocode vorgeschrieben, welche anschließend in Python-Quellcode
+via KI umgeschrieben wurden. Anschließend gab es eine Prüfung und Anpassung.
+
+*3. Mistral Large 4: Grammatikalische Korrektur und Fehlererkennung*\
 Dieses Modell wurde abschließend zur sprachlichen Überarbeitung des Typst Dokuments eingesetzt. Es diente der Korrektur von Grammatik, Rechtschreibung und Zeichensetzung sowie der Erkennung inhaltlicher Unstimmigkeiten und unklarer Formulierungen im Text.
 
 == Archtekturentwurf
@@ -272,4 +276,67 @@ Audit-Eintraege dieses Tests (audit_trail.log):
 
 
 ERGEBNIS: B4/T6 bestanden (8/8 Pruefungen)
+```
+#pagebreak()
+
+== TA2 Bonus<protocol:bonus>
+```text
+B4/A2-Bonus - Zwei-Stufen-Schlüssel: Schluesselzerstoerung macht Chiffrate selbst im Backup unlesbar
+====================================================================================================
+
+    ok   Datenschluessel von SWN-001 intakt (nicht leer)
+    ok   SWN-001 hat Chiffrat-Zeilen (24 hourly_readings)
+
+    ok   Login abrechnung_swn -> HTTP 200
+[1] Backup der Datenbank ziehen (Kopie VOR der Schluesselzerstoerung)
+    ok   Backup enthaelt Chiffrat-Zeilen (192 hourly_readings)
+    Backup: backups/gridvault_backup_tA2.db
+[2] Zaehlpunkt SWN-001 VOR Schluesselzerstoerung lesen  ->  GET /metering-points/SWN-001
+    ok   HTTP 200 - lesbar
+    ok   Summe vorhanden
+    Antwort: {"mp_id":"SWN-001","name":"Erika Mustermann","tariff":"Haushaltsstrom","consumption_sum_kwh":18.17,"amount_eur":6.36,"lastprofil":"[NICHT FREIGEGEBEN]"}
+    ok   Login kunde_swn -> HTTP 200
+[3] Datenschluessel von SWN-001 zerstoeren (Kunden-Loeschung)  ->  DELETE /admin/metering-points/SWN-001/data-key
+    ok   HTTP 200 - Schluessel zerstoert
+    ok   data_key_destroyed = true
+    ok   Chiffrat-Zeilen verbleiben in der DB
+    ok   readable = false
+    Antwort: {"mp_id":"SWN-001","data_key_destroyed":true,"ciphertext_rows_remaining":24,"readable":false}
+    ok   Login abrechnung_swn -> HTTP 200
+[4] Zaehlpunkt SWN-001 NACH Schluesselzerstoerung lesen  ->  GET /metering-points/SWN-001
+    ok   HTTP 409 Integritaetsverletzung (Schluessel fehlt)
+    ok   Meldung nennt Zaehlpunkt-Kontext
+    Antwort: {"detail":"integrity violation: ciphertext does not match key or bound context 'SWN:SWN-001'"}
+[5] Beweis: Backup-Datei enthaelt die Chiffrat-Zeilen weiterhin physisch
+    ok   Backup: 192 Chiffrat-Zeilen vorhanden
+    Backup-Datei: backups/gridvault_backup_tA2.db (192 Zeilen)
+[6] Backup wiederherstellen (Simulierter Restore eines alten Backups)
+    ok   Nach Restore: 192 Chiffrat-Zeilen physisch wieder da
+[7] Schluessel erneut zerstoeren (Loeschanfrage besteht fort)
+    ok   Login kunde_swn -> HTTP 200
+    ok   HTTP 200 - Schluessel erneut zerstoert
+    ok   Login abrechnung_swn -> HTTP 200
+[8] Zaehlpunkt SWN-001 nach Restore+erneuter Zerstoerung lesen  ->  GET /metering-points/SWN-001
+    ok   HTTP 409 - Backup kann Daten NICHT wiederherstellen
+    Antwort: {"detail":"integrity violation: ciphertext does not match key or bound context 'SWN:SWN-001'"}
+
+    [cleanup] urspruenglicher Datenschluessel wiederhergestellt, Backup geloescht
+
+
+Audit-Eintraege dieses Tests (audit_trail.log):
+  seq=635 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u2 role=abrechnung action=login object=user result=success reason=credentials_ok
+  seq=636 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u2 role=abrechnung action=read_metering_point object=mp:SWN-001 result=success reason=authorized
+  seq=637 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u2 role=abrechnung action=logout object=session result=success reason=user_logout
+  seq=638 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u1 role=kunde action=login object=user result=success reason=credentials_ok
+  seq=639 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u1 role=kunde action=delete_customer_data object=mp:SWN-001 result=success reason=deletion_request
+  seq=640 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u1 role=kunde action=logout object=session result=success reason=user_logout
+  seq=641 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u2 role=abrechnung action=login object=user result=success reason=credentials_ok
+  seq=642 ts=2026-11-30T14:21:06+00:00 tenant=- user=u0 role=unknown action=logout object=session result=denied reason=session_invalid
+  seq=643 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u1 role=kunde action=login object=user result=success reason=credentials_ok
+  seq=644 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u1 role=kunde action=delete_customer_data object=mp:SWN-001 result=success reason=deletion_request
+  seq=645 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u1 role=kunde action=logout object=session result=success reason=user_logout
+  seq=646 ts=2026-11-30T14:21:06+00:00 tenant=SWN user=u2 role=abrechnung action=login object=user result=success reason=credentials_ok
+
+
+ERGEBNIS: B4/A2-Bonus bestanden (20/20 Pruefungen)
 ```
