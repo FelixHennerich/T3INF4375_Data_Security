@@ -8,7 +8,7 @@ Für die Bearbeitung der Aufgabe wurden folgende KI-Werkzeuge eingesetzt:
 Dieses Modell wurde zur Generierung und Strukturierung des Codes verwendet. Dabei wurden Vorschläge des Modells für die Implementierung einzelner Programmteile sowie ganzer Klassen übernommen, geprüft und an die Aufgabenstellung angepasst.
 
 *2. DeepSeek V4.1 Flash (Mistral Hosted): Test-Generierung* \
-Die Testdateien im `/test` Ordner wurden von Hand als Pseudocode vorgeschrieben, welcher anschließend in Python-Quellcode
+Die Testdateien im `/test` Ordner wurden von eigenständig als Pseudocode vorgeschrieben, welcher anschließend in Python-Quellcode
 via KI umgeschrieben wurden. Anschließend gab es eine Prüfung und Anpassung.
 
 *3. Mistral Large 4: Grammatikalische Korrektur und Fehlererkennung*\
