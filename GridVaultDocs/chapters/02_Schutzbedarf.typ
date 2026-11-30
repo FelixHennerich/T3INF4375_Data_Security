@@ -22,10 +22,12 @@
 caption: [CIA-Tabelle der drei Datenklassen]
 )
 #pagebreak()
+\
 == Lastgang vs. Monatssumme
 
 Der stündliche Lastgang ist wesentlich sensibler da er auf genaue Gewohnheitsmuster und Tagesabläufe eines Menschen Rückschlüsse ziehen lässt. Beispielsweise kann genau gesehen werden zu welchen Uhrzeiten ein Mensch bei der Arbeit ist und das Haus / die Wohnung damit perfekt für einen Einbruch wäre. Hier schlägt der DSGVO Grundsatz nach Art. 5 Abs. 1 der Datenminimierung ein. Die Daten müssen gemäß des Zwecks erhoben werden. Für den Abrechnungszweck ist lediglich die Summe notwendig. \ Technisch entschlüsselt das Gateway die Stundenwerte nur intern, um die Summe zu bilden und gibt der Abrechnungs-Rolle ausschließlich Summe und Betrag aus.
 
+\
 == Re-Identifikation trotz k-Anonymität
 
 Die Re-Identifikation ist bei einer frei wählbaren Kohortenkonstellation
@@ -47,7 +49,7 @@ dass Kohorten nicht frei wählbar sind. Es muss immer der Operand *PLZ*
 übergeben werden, über den summiert wird. Somit sind alle einer PLZ
 enthalten, und es gibt kein Paar von zulässigen Abfragen, bei denen eine
 Kohorte eine echte Teilmenge der anderen ist.
-
+#pagebreak()
 == Gegenmaßnahmen
 
 *1. Feste Kohorten*
