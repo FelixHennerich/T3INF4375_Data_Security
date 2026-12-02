@@ -32,4 +32,34 @@ caption: [Löschkonzept je Datenart (Querformat)],
 
 == Rechte und Rollen
 
+
+#show table: set text(size: 8pt)
+
+#figure(
+  table(
+  columns: (1.0fr, 1.1fr, 1.3fr, 1.1fr, 1.2fr),
+  stroke: 0.4pt,
+  inset: (x: 4pt, y: 4pt),
+  align: (x, y) => if y == 0 { center } else { left },
+  table.header([Fall (B4-Test)], [Soll laut Matrix], [Ist in GridVault], [Entscheidende Prüfung], [Mögliche Abweichung]),
+  [*Verweigert:* Abrechnung liest Zählpunkt des anderen Stadtwerks],
+  [Abrechnung sieht nur Zählpunkte des eigenen Stadtwerks],
+  [HTTP 403, generische Meldung; Audit-Grund `tenant_mismatch`],
+  [Mandantenvergleich in der Gateway-Kette: Mandant des Objekts $=$ Mandant der Session],
+  [Innerhalb des eigenen Stadtwerks keine weitere Einschränkung (kein Buchungskreis/Team); produktiv wäre eine Feinsteuerung zu ergänzen],
+  [*Verweigert:* Störungsdienst liest Segment ohne Freigabe],
+  [Zugang nur bei Bedarf und nur mit Freigabe durch die Leitstelle],
+  [HTTP 403 `no_valid_grant`; außerhalb des freigegebenen Segments und nach Ablauf ebenfalls 403],
+  [Objektprüfung gegen das Grant-Ticket: `state`$=$genehmigt, PLZ exakt die beantragte, `valid_until` nicht abgelaufen],
+  [Die Notfall-Begründung ist Freitext und wird nicht maschinenlesbar gegen das Segment geprüft; die Entscheidung liegt allein bei der Leitstelle],
+  [*Erfolgreiche* Störungsfreigabe mit Segmentzugriff],
+  [Leitstelle prüft und gibt frei (Vier-Augen); Störungsdienst sieht aktuelle Messwerte des betroffenen Segments],
+  [Anfrage offen $arrow$ genehmigt (30 Min.); 3 Zählpunkte mit letztem Wert, Name maskiert `[HIDDEN]`],
+  [Vier-Augen-Prüfung: Anfragesteller $!=$ Genehmiger, nur offene Anfragen; Grant befristet und segmentgebunden],
+  [Kein aktiver Widerruf vor Ablauf durch die Leitstelle; abgelaufene Grants bleiben als genehmigt stehen (vgl. B6.1 Tickets)],
+),
+caption: [Vergleich zweier verweigerter Zugriffe und einer Störungsfreigabe mit der Soll-Matrix],
+)
+
+
 == Datenschutzvorfall
