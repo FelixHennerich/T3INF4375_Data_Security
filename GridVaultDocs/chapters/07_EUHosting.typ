@@ -21,3 +21,5 @@ Bei wirksamer DPF-Zertifizierung beruht die Übermittlung auf dem Angemessenheit
 
 Ohne oder ohne passende DPF-Zertifizierung sind Standardvertragsklauseln und eine Transfer-Folgenabschätzung erforderlich, da das US-Recht grundsätzlich Zugriffe erlaubt.
 == Drittlandtransfer
+
+Für Kanada besteht ein Angemessenheitsbeschluss der DSGVO-Kommission, sodass die Bewertung wie im DPF-Fall ausfällt -> SCC und TIA sind nicht erforderlich. AVV reicht
