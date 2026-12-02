@@ -42,3 +42,11 @@ Ja, aus Sicht der Stadtwerke handelt es sich bei den pseudonymisierten Exporten 
 Aus sicht eines dritten ohne Zugang zum Stadtwerkschlüssel wären die Exporte nicht unmittelbar personenbezogen.
 
 Eine unmittelbare Folge ist, dass auch die Verarbeitung in der Analyseumgebung eine Verarbeitung personenbezogener Daten ist und daher einer eigenen Rechtsgrundlage bedarf, sowie den Kunden in der Datenschutzerklärung anzukündigen ist.
+
+
+
+== Kundeninformation
+
+Kunden werden durch einen gemeinsamen Datenschutzhinweis für Webseite und Stromvertrag informiert (Art. 13 DSGVO). Der Hinweis nennt Zwecke, Rechtsgrundlagen und Empfänger einschließlich Zweck und Empfänger der Analyseexporte. Auch eine Anonymisierung rechtfertigt keine beliebige Weiternutzung, da der Anonymisierungsvorgang selbst zweckgebunden ist (Art. 5 Abs. 1 lit. a und b DSGVO).
+
+Auskunftsanfragen richten sich an das eigene Stadtwerk und werden binnen eines Monats beantwortet (Art. 12 Abs. 3 DSGVO). Der vollständige Hinweis ist als separate PDF-Anlage beigefügt.
