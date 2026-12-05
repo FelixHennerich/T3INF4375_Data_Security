@@ -7,6 +7,8 @@
 
 Diese Aufgabe wurde tabellarisch in @appendix:löschkonzept bearbeitet.
 
+Wie die Simulation aus A6 (`scripts/backup_restore_simulation.py`) zeigt, werden nach einer Backup-Wiederherstellung der Löschlauf erneut angewendet und die vernichteten Datenschlüssel nicht mit wiederhergestellt, sodass wiedererstandene Chiffrate dauerhaft unlesbar bleiben.
+
 == Rechte und Rollen
 
 

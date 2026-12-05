@@ -49,4 +49,4 @@ Eine unmittelbare Folge ist, dass auch die Verarbeitung in der Analyseumgebung e
 
 Kunden werden durch einen gemeinsamen Datenschutzhinweis für Webseite und Stromvertrag informiert (Art. 13 DSGVO). Der Hinweis nennt Zwecke, Rechtsgrundlagen und Empfänger einschließlich Zweck und Empfänger der Analyseexporte. Auch eine Anonymisierung rechtfertigt keine beliebige Weiternutzung, da der Anonymisierungsvorgang selbst zweckgebunden ist (Art. 5 Abs. 1 lit. a und b DSGVO).
 
-Auskunftsanfragen richten sich an das eigene Stadtwerk und werden binnen eines Monats beantwortet (Art. 12 Abs. 3 DSGVO). Der vollständige Hinweis ist als separate PDF-Anlage beigefügt.
+Die Bearbeitung einer Auskunftsanfrage zu GridVault-Daten läuft beim eigenen Stadtwerk: Nach Prüfung der Identität (Art. 12 Abs. 6 DSGVO) stellt es die zum Zählpunkt gespeicherten Daten (Vertragsstammdaten, Lastgang, Abrechnungsdaten) samt Verarbeitungszwecken, Empfängern und Speicherdauer zusammen und antwortet binnen eines Monats (Art. 12 Abs. 3, Art. 15 DSGVO). Der vollständige Hinweis ist als separate PDF-Anlage beigefügt.
