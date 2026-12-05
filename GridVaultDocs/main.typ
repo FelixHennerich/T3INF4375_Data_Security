@@ -12,9 +12,7 @@
   at-university: true, 
   type-of-thesis: "Dokumentation",
   show-declaration-of-authorship: true,
-  bibliography: bibliography("sources.bib"),
   date: datetime.today(),
-  glossary: glossary-entries,          // glossary terms from external file (see below)
   language: "de",                      // en, de
   supervisor: (
     university: "Florian Schüssler"

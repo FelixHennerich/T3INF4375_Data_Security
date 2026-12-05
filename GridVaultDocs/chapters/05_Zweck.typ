@@ -21,7 +21,7 @@
   [Name (`enc_name`)], [X], [], [Rechnung muss korrekt adressiert sein. Netzanalyst darf nur pseudonymisierte Daten bekommen.],
   [Adresse (`enc_address`)], [X], [], [Zustellung der Rechnung für Abrechnung. Analyst darf nicht genaue Adresse, nur PLZ-Gebiete sehen.],
   [Zuordnung zum Kundenkonto (`customer_user_id`)], [X], [], [Verknüpft Zählpunkt und Vertrag für Abrechnung. In der Analyse durch HMAC Pseudonymisiert],
-  [Stundenwert (`enc_value`)], [(X)], [X], [Abrechnung benötigt nur die Summe nciht jeden Studenwert. Netzplanung muss aber den genauen Verlauf der Stundenwerte sehen können.],
+  [Stundenwert (`enc_value`)], [(X)], [X], [Abrechnung benötigt nur die Summe nicht jeden Studenwert. Netzplanung muss aber den genauen Verlauf der Stundenwerte sehen können.],
   [Zeitstempel (`timestamp`)], [], [X], [Abrechnung muss nur über die Rechnungsperiode aggregieren und muss die Zeitstempel nicht sehen. Netzanalyse hingegen muss genau planen zu welcher Zeit welche Last wo ist.],
 ),
 caption: [Erforderlichkeit der Datenfelder für Abrechnung und Netzplanung],

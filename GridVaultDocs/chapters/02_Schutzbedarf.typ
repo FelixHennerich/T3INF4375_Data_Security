@@ -14,9 +14,9 @@
   stroke: 0.5pt,
   inset: (x: 4pt, y: 4pt),
   align: (x, y) => if y == 0 { center } else { left },
-  table.header([Datenklasse], [Confidentiallity], [Integrity], [Availability]),
-  [Vertragsstammdaten (Name, Adresse, ...)], [*Hoch* \ Daten Identifizieren Kunden unmittelbar aber es ergeben sich noch keine Verhaltensprofile], [*Hoch* \ Manipulierte Adresse führt zu falschen Abrechnungen], [*Hoch* \ Ohne Stammdaten kann keine Zuordnung zwischen Zählpunkt und Kunde mehr stattfinden und Betrieb stockt.],
-  [Lastgangdaten \ (Stundenwerte)], [*Sehr Hoch* \ Stündliche Lastgänge verraten Gewohnheiten von Menschen wie beispielsweise ob jemand zuhause ist. -> Nützliche infos für Einbrüche], [*Hoch* \ Falsche Werte verfälschen Rechnungen wodurch falsche Rechnungen geschrieben werden], [*Mittel* \ Fehlende Werte zwischendrin können aus Zählerstand dennoch ermittelt werden. Nur schlecht für Netzanalyse],
+  table.header([Datenklasse], [Confidentiality], [Integrity], [Availability]),
+  [Vertragsstammdaten (Name, Adresse, ...)], [*Hoch* \ Daten identifizieren Kunden unmittelbar aber es ergeben sich noch keine Verhaltensprofile], [*Hoch* \ Manipulierte Adresse führt zu falschen Abrechnungen], [*Hoch* \ Ohne Stammdaten kann keine Zuordnung zwischen Zählpunkt und Kunde mehr stattfinden und Betrieb stockt.],
+  [Lastgangdaten \ (Stundenwerte)], [*Sehr Hoch* \ StündlichConfidentialitye Lastgänge verraten Gewohnheiten von Menschen wie beispielsweise ob jemand zuhause ist. -> Nützliche Infos für Einbrüche], [*Hoch* \ Falsche Werte verfälschen Rechnungen wodurch falsche Rechnungen geschrieben werden], [*Mittel* \ Fehlende Werte zwischendrin können aus Zählerstand dennoch ermittelt werden. Nur schlecht für Netzanalyse],
   [Abrechnungsdaten (Verbrauchssumme, ...)], [*Mittel* \ Monatssumme zeigt Verbrauchsverhalten weiterhin nur nicht stundenaktuell], [*Sehr Hoch* \ Abrechnungen sind rechtsverbindliche Forderungen -> Falschabrechnung muss ausgeschlossen werden], [*Hoch* \ Abrechnungen müssen fristgerecht enstehen sonst verzögert sich Zahlungseingang],
 ),
 caption: [CIA-Tabelle der drei Datenklassen]
@@ -38,7 +38,7 @@ Angenommen es gibt: \
 ` ∈ {"SWN-001", "SWN-002", "SWN-003", "SWN-004"}`\
 *Abfrage $A_2$* ` ∈ {"SWN-002", "SWN-003", "SWN-004"}`\
 
-Die Bedingung `n ≥ k` ist gilt, da bei $A_1$ $n = 4 >= k = 3$ und bei
+Die Bedingung `n ≥ k` gilt, da bei $A_1$ $n = 4 >= k = 3$ und bei
 $A_2$ $n = 3 >= k = 3$ gegeben ist. \ 
 
 Durch Subtraktion von $A_1 - A_2$ erhalten wir
@@ -54,7 +54,7 @@ Kohorte eine echte Teilmenge der anderen ist.
 
 *1. Feste Kohorten*
 
-Die Summation wird vom System vorgegeben (z. B. immer gesamte PLZ-Gruppen, wie implementiert), sodass ein Analyst keine eigenen Zählpunkt-Mengen kombinieren und keine zwei Mengen mit nur einem Haushalt Unterschied erzeugen kann. Dies hat praktisch keine auswirkung auf die grobe Netzplanung. Nur feinere räumliche Analysen werden eingeschränkt.
+Die Summation wird vom System vorgegeben (z. B. immer gesamte PLZ-Gruppen, wie implementiert), sodass ein Analyst keine eigenen Zählpunkt-Mengen kombinieren und keine zwei Mengen mit nur einem Haushalt Unterschied erzeugen kann. Dies hat praktisch keine Auswirkung auf die grobe Netzplanung. Nur feinere räumliche Analysen werden eingeschränkt.
 
 *2. Abfragebudget*
 

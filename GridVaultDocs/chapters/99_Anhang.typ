@@ -15,7 +15,7 @@ via KI umgeschrieben wurden. Anschließend gab es eine Prüfung und Anpassung.
 Dieses Modell wurde abschließend zur sprachlichen Überarbeitung des Typst Dokuments eingesetzt. Es diente der Korrektur von Grammatik, Rechtschreibung und Zeichensetzung sowie der Erkennung inhaltlicher Unstimmigkeiten und unklarer Formulierungen im Text.
 
 *4. Mistral Large 4: Ausformulierung der Datenschutzhinweise*\
-Diese Modell wurde mit Daten zur erstellung von Datenschutzhinweisen, sowie Datenschutzhinweisen von mehreren Stromanbietern befüllt und anschließend wurde Teile generiert und übernommen. Alle Inhalte wurden geprüft und mit der Aufgabenstellung abgeglichen
+Diese Modell wurde mit Daten zur Erstellung von Datenschutzhinweisen, sowie Datenschutzhinweisen von mehreren Stromanbietern befüllt und anschließend wurden Textabschnitte generiert und übernommen. Alle Inhalte wurden geprüft und mit der Aufgabenstellung abgeglichen
 
 == Archtekturentwurf
 
