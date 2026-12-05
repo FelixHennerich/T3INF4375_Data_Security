@@ -44,10 +44,10 @@ caption: [Vergleich zweier verweigerter Zugriffe und einer Störungsfreigabe mit
 == Datenschutzvorfall
 
 
-#text(fill:red)[*Annahme:* In GridVault gibt es, soweit ich das sehe, keine Support-Rolle mit Lesezugriff, der Supportdienst des Providers technisch auf die Plattformtechnik beschränkt. Für die Bewertung wird daher angenommen, dass es ein solches Konto (z. B. ein technisches Administrationskonto des Betreibers, dem zusätzlich eine lesende Rolle zugewiesen wurde) gibt und der Export darüber lief.]
+#text(fill:red)[*Annahme:* In GridVault gibt es, soweit ich das sehe, keine Support-Rolle mit Lesezugriff, der Supportdienst des Providers ist technisch auf die Plattformtechnik beschränkt. Für die Bewertung wird daher angenommen, dass es ein solches Konto (z. B. ein technisches Administrationskonto des Betreibers, dem zusätzlich eine lesende Rolle zugewiesen wurde) gibt und der Export darüber lief.]
 
-Unter dieser Annahme liegt eine Verletzung der Vertraulichkeit personenbezogener Daten vor (Art. 33 Abs. 1 DSGVO). Ein unbefugter Dritter hat Lastgänge von 20 Haushalten exportiert. Da sich daraus Anwesenheit und Tagesrhythmus ablesen lassen und der Verbleib der Daten beim Angreifer unkontrollierbar ist, ist ein Risiko für die Betroffenen nicht unwahrscheinlich  Die Meldung an die Aufsichtsbehörde ist daher erforderlich, binnen 72 Stunden ab Bekanntwerden; die fehlende Veröffentlichung ist nur ein Umstand der Risikoabschätzung.
-Da ein hohes Risiko vorliegt müssen auch die Betroffenen Informiert werden.
+Unter dieser Annahme liegt eine Verletzung der Vertraulichkeit personenbezogener Daten vor (Art. 33 Abs. 1 DSGVO). Ein unbefugter Dritter hat Lastgänge von 20 Haushalten exportiert. Da sich daraus Anwesenheit und Tagesrhythmus ablesen lassen und der Verbleib der Daten beim Angreifer unkontrollierbar ist, ist ein Risiko für die Betroffenen nicht unwahrscheinlich. Die Meldung an die Aufsichtsbehörde ist daher erforderlich, binnen 72 Stunden ab Bekanntwerden; die fehlende Veröffentlichung ist nur ein Umstand der Risikoabschätzung.
+Da ein hohes Risiko vorliegt, müssen auch die Betroffenen informiert werden.
 
 
 #show table: set text(size: 8pt)

@@ -8,16 +8,15 @@ Für die Bearbeitung der Aufgabe wurden folgende KI-Werkzeuge eingesetzt:
 Dieses Modell wurde zur Generierung und Strukturierung des Codes verwendet. Dabei wurden Vorschläge des Modells für die Implementierung einzelner Programmteile sowie ganzer Klassen übernommen, geprüft und an die Aufgabenstellung angepasst.
 
 *2. DeepSeek V4.1 Flash (Mistral Hosted): Test-Generierung* \
-Die Testdateien im `/test` Ordner wurden von eigenständig als Pseudocode vorgeschrieben, welcher anschließend in Python-Quellcode
-via KI umgeschrieben wurden. Anschließend gab es eine Prüfung und Anpassung.
+Die Testdateien im `/test`-Ordner wurden eigenständig als Pseudocode vorgeschrieben, welcher anschließend via KI in Python-Quellcode umgeschrieben wurde. Anschließend gab es eine Prüfung und Anpassung.
 
 *3. Mistral Large 4: Grammatikalische Korrektur und Fehlererkennung*\
 Dieses Modell wurde abschließend zur sprachlichen Überarbeitung des Typst Dokuments eingesetzt. Es diente der Korrektur von Grammatik, Rechtschreibung und Zeichensetzung sowie der Erkennung inhaltlicher Unstimmigkeiten und unklarer Formulierungen im Text.
 
 *4. Mistral Large 4: Ausformulierung der Datenschutzhinweise*\
-Diese Modell wurde mit Daten zur Erstellung von Datenschutzhinweisen, sowie Datenschutzhinweisen von mehreren Stromanbietern befüllt und anschließend wurden Textabschnitte generiert und übernommen. Alle Inhalte wurden geprüft und mit der Aufgabenstellung abgeglichen
+Dieses Modell wurde mit Daten zur Erstellung von Datenschutzhinweisen sowie Datenschutzhinweisen von mehreren Stromanbietern befüllt und anschließend wurden Textabschnitte generiert und übernommen. Alle Inhalte wurden geprüft und mit der Aufgabenstellung abgeglichen.
 
-== Archtekturentwurf
+== Architekturentwurf
 
 === Data Security
 

@@ -15,11 +15,11 @@ Datenbank und Backups enthalten nur Chiffrate, dort ist kein Klartextzugriff mö
 
 == AVV und Drittlandtransfer
 
-Jeder Fernsupport der METO AG ist eine Übermittlung in ein Drittland und braucht eine Rechtsgrundlage. Zunächst ist das DPF-Zertifikat zu prüfen. Es muss aktuell gelistet und inhaltlich passend sein (Smart-Meter-Daten fallen unter Non-HR Data). Zusätzlich erforderlich: eine AVV mit der METO AG bzw. ihre Einbindung als Subauftragsverarbeiterin der METO-HUB. Der Supportzugriff nur bei Bedarf, befristet und protokolliert, idealerweise über einen Jump-Host ohne fachlichen Lesezugriff, sowie eine Aktualisierung des Datenschutzhinweises.
+Jeder Fernsupport der METO AG ist eine Übermittlung in ein Drittland und braucht eine Rechtsgrundlage. Zunächst ist das DPF-Zertifikat zu prüfen. Es muss aktuell gelistet und inhaltlich passend sein (Smart-Meter-Daten fallen unter Non-HR Data). Zusätzlich erforderlich: eine AVV mit der METO AG bzw. ihre Einbindung als Subauftragsverarbeiterin der METO-HUB. Erforderlich sind außerdem ein Supportzugriff nur bei Bedarf, befristet und protokolliert – idealerweise über einen Jump-Host ohne fachlichen Lesezugriff – sowie eine Aktualisierung des Datenschutzhinweises.
 
 Bei wirksamer DPF-Zertifizierung beruht die Übermittlung auf dem Angemessenheitsbeschluss. SCC und eine TIA sind dann nicht erforderlich. Die Verantwortlichen (SWN und SWB) haben dies zu gewährleisten, also Zertifikat und Praxis laufend zu prüfen.
 
 Ohne oder ohne passende DPF-Zertifizierung sind Standardvertragsklauseln und eine Transfer-Folgenabschätzung erforderlich, da das US-Recht grundsätzlich Zugriffe erlaubt.
 == Drittlandtransfer
 
-Für Kanada besteht ein Angemessenheitsbeschluss der DSGVO-Kommission, sodass die Bewertung wie im DPF-Fall ausfällt -> SCC und TIA sind nicht erforderlich. AVV reicht
+Für Kanada besteht ein Angemessenheitsbeschluss der EU-Kommission, sodass die Bewertung wie im DPF-Fall ausfällt: SCC und TIA sind nicht erforderlich, eine AVV reicht.

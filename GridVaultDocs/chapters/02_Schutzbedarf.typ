@@ -17,7 +17,7 @@
   table.header([Datenklasse], [Confidentiality], [Integrity], [Availability]),
   [Vertragsstammdaten (Name, Adresse, ...)], [*Hoch* \ Daten identifizieren Kunden unmittelbar aber es ergeben sich noch keine Verhaltensprofile], [*Hoch* \ Manipulierte Adresse führt zu falschen Abrechnungen], [*Hoch* \ Ohne Stammdaten kann keine Zuordnung zwischen Zählpunkt und Kunde mehr stattfinden und Betrieb stockt.],
   [Lastgangdaten \ (Stundenwerte)], [*Sehr Hoch* \ StündlichConfidentialitye Lastgänge verraten Gewohnheiten von Menschen wie beispielsweise ob jemand zuhause ist. -> Nützliche Infos für Einbrüche], [*Hoch* \ Falsche Werte verfälschen Rechnungen wodurch falsche Rechnungen geschrieben werden], [*Mittel* \ Fehlende Werte zwischendrin können aus Zählerstand dennoch ermittelt werden. Nur schlecht für Netzanalyse],
-  [Abrechnungsdaten (Verbrauchssumme, ...)], [*Mittel* \ Monatssumme zeigt Verbrauchsverhalten weiterhin nur nicht stundenaktuell], [*Sehr Hoch* \ Abrechnungen sind rechtsverbindliche Forderungen -> Falschabrechnung muss ausgeschlossen werden], [*Hoch* \ Abrechnungen müssen fristgerecht enstehen sonst verzögert sich Zahlungseingang],
+  [Abrechnungsdaten (Verbrauchssumme, ...)], [*Mittel* \ Monatssumme zeigt Verbrauchsverhalten weiterhin nur nicht stundenaktuell], [*Sehr Hoch* \ Abrechnungen sind rechtsverbindliche Forderungen -> Falschabrechnung muss ausgeschlossen werden], [*Hoch* \ Abrechnungen müssen fristgerecht entstehen, sonst verzögert sich der Zahlungseingang],
 ),
 caption: [CIA-Tabelle der drei Datenklassen]
 )
@@ -25,7 +25,7 @@ caption: [CIA-Tabelle der drei Datenklassen]
 \
 == Lastgang vs. Monatssumme
 
-Der stündliche Lastgang ist wesentlich sensibler da er auf genaue Gewohnheitsmuster und Tagesabläufe eines Menschen Rückschlüsse ziehen lässt. Beispielsweise kann genau gesehen werden zu welchen Uhrzeiten ein Mensch bei der Arbeit ist und das Haus / die Wohnung damit perfekt für einen Einbruch wäre. Hier schlägt der DSGVO Grundsatz nach Art. 5 Abs. 1 der Datenminimierung ein. Die Daten müssen gemäß des Zwecks erhoben werden. Für den Abrechnungszweck ist lediglich die Summe notwendig. \ Technisch entschlüsselt das Gateway die Stundenwerte nur intern, um die Summe zu bilden und gibt der Abrechnungs-Rolle ausschließlich Summe und Betrag aus.
+Der stündliche Lastgang ist wesentlich sensibler, da er auf genaue Gewohnheitsmuster und Tagesabläufe eines Menschen Rückschlüsse ziehen lässt. Beispielsweise kann genau gesehen werden zu welchen Uhrzeiten ein Mensch bei der Arbeit ist und das Haus / die Wohnung damit perfekt für einen Einbruch wäre. Hier schlägt der DSGVO-Grundsatz der Datenminimierung nach Art. 5 Abs. 1 ein. Die Daten müssen gemäß dem Zweck erhoben werden. Für den Abrechnungszweck ist lediglich die Summe notwendig. \ Technisch entschlüsselt das Gateway die Stundenwerte nur intern, um die Summe zu bilden und gibt der Abrechnungs-Rolle ausschließlich Summe und Betrag aus.
 
 \
 == Re-Identifikation trotz k-Anonymität
@@ -42,7 +42,7 @@ Die Bedingung `n ≥ k` gilt, da bei $A_1$ $n = 4 >= k = 3$ und bei
 $A_2$ $n = 3 >= k = 3$ gegeben ist. \ 
 
 Durch Subtraktion von $A_1 - A_2$ erhalten wir
-nun die Menge $A_3 =$ `{"SWN-001"}` -> heißt, die Werte eines einzelnen Haushalts.
+nun die Menge $A_3 =$ `{"SWN-001"}` -> d. h. die Werte eines einzelnen Haushalts.
 
 Die gewählte Implementierung verhindert diese Re-Identifikation dadurch,
 dass Kohorten nicht frei wählbar sind. Es muss immer der Operand *PLZ*
