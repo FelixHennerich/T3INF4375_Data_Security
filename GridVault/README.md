@@ -61,3 +61,9 @@ uv run python scripts/verify_audit.py
 ```bash
 uv run python scripts/backup_restore_simulation.py
 ```
+
+## Bruno-Tests
+
+Im Repository ist außerdem noch der `bruno/`Ordner aufzufinden. In diesem Ordner ist eine Bruno-Constellation mit einer Reihe an POST/GET/DELETE Anfragen um die API zu testen. Dafür ist die Open-Source Software "Bruno" Notwendig.
+
+> Diese Tests sind etwas anschaulicher als die Python Testskripte, da man genau nachvollziehen kann was passiert.

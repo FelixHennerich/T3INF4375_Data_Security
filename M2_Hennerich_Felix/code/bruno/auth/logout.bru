@@ -1,0 +1,14 @@
+meta {
+  name: logout
+  seq: 10
+}
+
+post {
+  url: {{baseUrl}}/auth/logout
+  body: none
+  auth: none
+}
+
+docs {
+  M4 (A1). Beendet die Session; Ereignis im Audit-Trail.
+}

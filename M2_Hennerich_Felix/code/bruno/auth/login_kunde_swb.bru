@@ -1,0 +1,22 @@
+meta {
+  name: login_kunde_swb
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "username": "{{userKundeSwb}}",
+    "password": "{{pwKundeSwb}}"
+  }
+}
+
+docs {
+  M4 (A1). Kunde des anderen Stadtwerks - fuer Mandantentrennung-Tests
+  (B4/T2b: Abrechnung SWN fragt SWB-Zaehlpunkt ab).
+}

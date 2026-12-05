@@ -1,0 +1,15 @@
+{
+  "name": "GridVault API",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ],
+  "size": 0.007840156555175781,
+  "filesCount": 25,
+  "presets": {
+    "requestType": "http",
+    "requestUrl": "localhost:8000"
+  },
+  "version": "1"
+}

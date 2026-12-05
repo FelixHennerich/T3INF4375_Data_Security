@@ -1,0 +1,21 @@
+meta {
+  name: login_netzanalyst_swn
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "username": "{{userNetzanalystSwn}}",
+    "password": "{{pwNetzanalystSwn}}"
+  }
+}
+
+docs {
+  M4 (A1). Rolle netzanalyst, SWN - fuer B4/T3.
+}

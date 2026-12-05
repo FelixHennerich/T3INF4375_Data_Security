@@ -1,0 +1,32 @@
+meta {
+  name: create_approval_request
+  seq: 20
+}
+
+post {
+  url: {{baseUrl}}/outages/approval-requests
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "plz": "{{plzSwnCohorte3}}",
+    "ticket_number": "T-2026-1001",
+    "reason": "Gemeldeter Spannungsabfall im Netzsegment, Pruefung vor Ort erforderlich."
+  }
+}
+
+docs {
+  M8 (A4, B4/T4 Schritt 2). Als stoerung_swn: Anfrage fuer ein Segment mit
+  Ticketnummer + Begruendung (Mindestlaenge). Die Begruendung bleibt im
+  geschuetzten Ticketsystem und geht NIE ins Audit-Log (A8).
+
+  Die erzeugte request_id wird automatisch in die Environment-Variable
+  approvalRequestId geschrieben (siehe Script unten) - grant_approval
+  greift damit immer auf die gerade angelegte Anfrage.
+}
+
+script:post-response {
+  bru.setEnvVar("approvalRequestId", res.body.request_id)
+}

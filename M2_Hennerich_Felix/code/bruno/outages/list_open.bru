@@ -1,0 +1,15 @@
+meta {
+  name: list_open_requests
+  seq: 21
+}
+
+get {
+  url: {{baseUrl}}/outages/approval-requests
+  body: none
+  auth: none
+}
+
+docs {
+  M8 (A4, B4/T4 Schritt 3a). Als leitstelle_swn: offene Anfragen des
+  eigenen Stadtwerks. Leitstelle hat selbst KEINEN Datenzugriff.
+}

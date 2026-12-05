@@ -1,0 +1,15 @@
+meta {
+  name: get_mp_other_tenant
+  seq: 14
+}
+
+get {
+  url: {{baseUrl}}/metering-points/{{mpSwb001}}
+  body: none
+  auth: none
+}
+
+docs {
+  M6 (B4/T2b). Als abrechnung_swn einen Zaehlpunkt von SWB abfragen.
+  Erwartet: abgelehnt (Mandantentrennung), Ablehnung im Audit-Trail.
+}

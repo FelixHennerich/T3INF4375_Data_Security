@@ -1,0 +1,26 @@
+meta {
+  name: deletion_run
+  seq: 24
+}
+
+post {
+  url: {{baseUrl}}/admin/deletion-run
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "retention_days": 30,
+    "dry_run": true,
+    "exceptions": []
+  }
+}
+
+docs {
+  M9 (A6). Konfigurierbarer Loeschlauf fuer Lastgaenge und Analyseexporte
+  mit nachvollziehbarem Fristbeginn (Messzeitpunkt) und begruendeten
+  Ausnahmen (mp_id + Grund-CODE). Eigenes Stadtwerk, Rolle abrechnung.
+  dry_run=false loescht wirklich; Ereignis wird OHNE geloeschte Inhalte
+  ins Audit-Log geschrieben (A8), Zaehlungen im DeletionRun-Datensatz.
+}

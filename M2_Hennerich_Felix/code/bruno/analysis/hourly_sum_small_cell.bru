@@ -1,0 +1,15 @@
+meta {
+  name: cohort_hourly_sum_small_cell
+  seq: 17
+}
+
+get {
+  url: {{baseUrl}}/analysis/plz/{{plzSwnCohorteKlein}}/hourly-sum
+  body: none
+  auth: none
+}
+
+docs {
+  M7 (A3, B4/T3). Kohorte mit n < k (k = 3) -> Ablehnung mit Angabe von
+  n und k (Kleinzellenschutz, verhindert Differenzangriffe).
+}

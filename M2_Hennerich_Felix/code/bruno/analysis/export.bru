@@ -1,0 +1,16 @@
+meta {
+  name: cohort_export
+  seq: 18
+}
+
+post {
+  url: {{baseUrl}}/analysis/plz/{{plzSwnCohorte3}}/export
+  body: none
+  auth: none
+}
+
+docs {
+  M7 (A3). Export fuer die Analyseumgebung: nur HMAC-Pseudonyme (eigener
+  Schluessel je Stadtwerk, NICHT der Hauptschluessel) plus Stundensummen.
+  Gespeichert in AnalysisExport mit retention_until (M9-Loeschlauf).
+}

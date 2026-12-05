@@ -1,0 +1,16 @@
+meta {
+  name: grant_approval
+  seq: 22
+}
+
+post {
+  url: {{baseUrl}}/outages/approval-requests/{{approvalRequestId}}/grant
+  body: none
+  auth: none
+}
+
+docs {
+  M8 (A4, B4/T4 Schritt 3b). Als leitstelle_swn (nicht der Antragsteller,
+  Vier-Augen-Prinzip): Freigabe gilt NUR fuer das beantragte Segment und
+  nur 30 Minuten (konfigurierbar, fuer den Test verkuerzt).
+}

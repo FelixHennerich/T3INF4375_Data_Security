@@ -1,0 +1,15 @@
+meta {
+  name: list_metering_points
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/metering-points
+  body: none
+  auth: none
+}
+
+docs {
+  M6 (A2/A3). Zaehlpunkte des Aufrufers, nur Klartext-Felder (ID, Stadtwerk,
+  PLZ, Tarif). Als Kunde nur der eigene.
+}

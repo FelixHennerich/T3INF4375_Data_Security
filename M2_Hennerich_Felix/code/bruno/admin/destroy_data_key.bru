@@ -1,0 +1,20 @@
+meta {
+  name: destroy_data_key
+  seq: 25
+}
+
+delete {
+  url: {{baseUrl}}/admin/metering-points/{{mpKundeSwn}}/data-key
+  body: none
+  auth: none
+}
+
+docs {
+  M9 (A2 Bonus): Kundenloeschung per Krypto-Shredding. Als kunde_swn
+  wird der gewrappte Datenschluessel des EIGENEN Zaehlpunkts vernichtet
+  (Loeschverlangen, Art. 17 DS-GVO). Chiffratzeilen bleiben physisch
+  erhalten (auch in bereits gezogenen Backups), sind aber ohne den
+  vernichteten Schluessel fuer niemanden mehr entzifferbar.
+  Danach: get_mp_own_kunde -> 409 Integritaetsverletzung (unlesbar).
+  Zuruecksetzen nur per Regeneration: scripts/generate_testdata.py
+}

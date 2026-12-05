@@ -1,0 +1,21 @@
+meta {
+  name: login_abrechnung_swn
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "username": "{{userAbrechnungSwn}}",
+    "password": "{{pwAbrechnungSwn}}"
+  }
+}
+
+docs {
+  M4 (A1). Rolle abrechnung, SWN - fuer B4/T2.
+}

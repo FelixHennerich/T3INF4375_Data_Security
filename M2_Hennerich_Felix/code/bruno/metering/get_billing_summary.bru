@@ -1,0 +1,17 @@
+meta {
+  name: get_mp_billing_summary
+  seq: 15
+}
+
+get {
+  url: {{baseUrl}}/metering-points/{{mpKundeSwn}}
+  body: none
+  auth: none
+}
+
+docs {
+  M6 (A3, B4/T2a). Als abrechnung_swn: Name, Zaehlpunkt, Tarif,
+  Verbrauchssumme, Betrag; Lastgang als [NICHT FREIGEGEBEN].
+  Vorher login_abrechnung_swn senden. Einzelwerte verlassen das Gateway
+  nicht - nur die Summe.
+}

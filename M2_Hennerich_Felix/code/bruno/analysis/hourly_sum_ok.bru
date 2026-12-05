@@ -1,0 +1,15 @@
+meta {
+  name: cohort_hourly_sum_n_ge_3
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/analysis/plz/{{plzSwnCohorte3}}/hourly-sum
+  body: none
+  auth: none
+}
+
+docs {
+  M7 (A3, B4/T3). Als netzanalyst_swn: Kohorte (alle Zaehlpunkte einer PLZ)
+  mit n >= 3 -> Stundensumme der Kohorte. Nie Namen/Einzelwerte.
+}

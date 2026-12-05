@@ -1,0 +1,18 @@
+meta {
+  name: segment_read_in_segment
+  seq: 23
+}
+
+get {
+  url: {{baseUrl}}/outages/plz/{{plzSwnCohorte3}}/metering-points
+  body: none
+  auth: none
+}
+
+docs {
+  M8 (A4, B4/T4 Schritt 4). Als stoerung_swn MIT gueltiger Freigabe:
+  Zaehlpunkt, PLZ, letzter Messwert; Name als [HIDDEN].
+  Danach: PLZ-Angabe im URL auf eine andere PLZ aendern -> Schritt 5
+  (ausserhalb des Segments, abgelehnt). Nach Ablauf -> Schritt 6
+  (abgelehnt, Dauer in der Config verkuerzen).
+}

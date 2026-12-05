@@ -1,0 +1,21 @@
+meta {
+  name: login_stoerung_swn
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "username": "{{userStoerungSwn}}",
+    "password": "{{pwStoerungSwn}}"
+  }
+}
+
+docs {
+  M4 (A1). Rolle stoerungsdienst, SWN - fuer B4/T4.
+}

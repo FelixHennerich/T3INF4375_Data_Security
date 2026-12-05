@@ -1,0 +1,15 @@
+meta {
+  name: get_mp_own_kunde
+  seq: 12
+}
+
+get {
+  url: {{baseUrl}}/metering-points/{{mpKundeSwn}}
+  body: none
+  auth: none
+}
+
+docs {
+  M6 (A3). Als kunde: alle Felder inkl. Stundenwerte im Klartext, nur der
+  eigene Zaehlpunkt (ID-Match Konto <-> Zaehlpunkt).
+}

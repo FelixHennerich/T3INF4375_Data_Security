@@ -1,0 +1,16 @@
+meta {
+  name: get_readings_own_kunde
+  seq: 13
+}
+
+get {
+  url: {{baseUrl}}/metering-points/{{mpKundeSwn}}/readings
+  body: none
+  auth: none
+}
+
+docs {
+  M6 (A2/T5). Stundenwerte, entschluesselt mit Kontextpruefung (AAD Weg b).
+  Nach Chiffrat-Vertauschung in der DB: Integritaetsverletzung mit
+  Zaehlpunkt + Zeitstempel.
+}

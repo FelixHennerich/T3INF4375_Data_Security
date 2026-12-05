@@ -1,0 +1,23 @@
+meta {
+  name: login_kunde_swn
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "username": "{{userKundeSwn}}",
+    "password": "{{pwKundeSwn}}"
+  }
+}
+
+docs {
+  M4 (A1, B4/T1 Schritt 2). Erwartet: Session-Cookie (HttpOnly) mit Rolle
+  kunde und Stadtwerk SWN; Erfolg im Audit-Trail. Alle weiteren Requests
+  laufen gegen dieses Cookie (Bruno-Cookie-Jar).
+}
