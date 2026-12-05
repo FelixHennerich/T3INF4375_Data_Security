@@ -2,19 +2,21 @@
 
 == KI-Deklaration
 
-Für die Bearbeitung der Aufgabe wurden folgende KI-Werkzeuge eingesetzt:
+Eingesetzte KI-Werkzeuge und Verwendungszweck:
 
-*1. Mistral Vibe (GLM 5.3): Code-Generierung* \
-Dieses Modell wurde zur Generierung und Strukturierung des Codes verwendet. Dabei wurden Vorschläge des Modells für die Implementierung einzelner Programmteile sowie ganzer Klassen übernommen, geprüft und an die Aufgabenstellung angepasst.
+*1. Mistral Vibe (GLM 5.3): Code-Generierung und Review* \
+Der komplette Quellcode von Teil A wurde KI-gestützt generiert. Architektur- und Entwurfsentscheidungen lagen bei mir, die Implementierung der Module erfolgte auf meine Vorgaben hin durch das Modell und wurde von mir geprüft, an die Aufgabenstellung angepasst und über die Tests aus B4 verifiziert. Die fertige Codebasis wurde zusätzlich KI-gestützt gegen die Aufgaben A1 bis A9 auf Lücken geprüft.
 
 *2. DeepSeek V4.1 Flash (Mistral Hosted): Test-Generierung* \
-Die Testdateien im `/test`-Ordner wurden eigenständig als Pseudocode vorgeschrieben, welcher anschließend via KI in Python-Quellcode umgeschrieben wurde. Anschließend gab es eine Prüfung und Anpassung.
+Die B4-Tests wurden von mir als Pseudocode vorgegeben, per KI in Python-Quellcode umgesetzt und anschließend geprüft und angepasst.
 
-*3. Mistral Large 4: Grammatikalische Korrektur und Fehlererkennung*\
-Dieses Modell wurde abschließend zur sprachlichen Überarbeitung des Typst Dokuments eingesetzt. Es diente der Korrektur von Grammatik, Rechtschreibung und Zeichensetzung sowie der Erkennung inhaltlicher Unstimmigkeiten und unklarer Formulierungen im Text.
+*3. Mistral Large 4: Textüberarbeitung in Teil B* \
+Korrektur von Grammatik, Rechtschreibung und Zeichensetzung über alle Kapitel. Eine KI-gestützte Prüfung der Ausarbeitung gegen die Aufgaben B1 bis B7 ergänzte die Eigenkontrolle. Einzelne kurze Passagen (Beispielsweise Begründungen zu T5 und T6 in B4) wurden KI-gestützt formuliert und nach Prüfung übernommen.
 
-*4. Mistral Large 4: Ausformulierung der Datenschutzhinweise*\
-Dieses Modell wurde mit Daten zur Erstellung von Datenschutzhinweisen sowie Datenschutzhinweisen von mehreren Stromanbietern befüllt und anschließend wurden Textabschnitte generiert und übernommen. Alle Inhalte wurden geprüft und mit der Aufgabenstellung abgeglichen.
+*4. Mistral Large 4: Datenschutzhinweise (B5.3)* \
+Die PDF-Anlage wurde auf Basis von Datenschutzhinweisen mehrerer Stromanbieter KI-gestützt erstellt, geprüft und mit Aufgabenstellung und Implementierung abgeglichen.
+
+*Verworfene Vorschläge:* Übernommen wurde nur, was den Vorgaben der Aufgabenstellung und den Vorlesungsprinzipien entspricht. Vorschläge, die beidem widersprachen (z. B. Verwahrung der Hauptschlüssel beim Anbieter statt BYOK), wurden verworfen.
 
 == Architekturentwurf
 
